@@ -2,6 +2,9 @@
 
 Standalone camera rep-counting test for REPGrind. Not part of the REPGrind app.
 
+## v0.9.0
+- **Build your own metcon.** On the Metcon tab, *Build your own* makes a chipper for time: add movements with reps, reorder or remove them, then *Use this metcon* or *Copy link* (the same `?metcon=` link as REPGrind makes). The last 5 metcons you used are kept on the phone under *My metcons*.
+
 ## v0.8.0
 - **More movements:** push-up, sit-up, toes-to-bar, box jump, box jump over (both feet must touch the box, hips not checked) and single-under. Each has its own sliders and simulator on the Practice page and works in metcons. Not tested on a real camera yet; thresholds are first guesses.
 
