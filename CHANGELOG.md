@@ -2,6 +2,9 @@
 
 Standalone camera rep-counting test for REPGrind. Not part of the REPGrind app.
 
+## v0.10.0
+- **Short tour for new users** on the METGrind page: loading a metcon or building one, starting, results, WOD Code and switching between the Grind apps. It shows once (not when the page is opened with a metcon link); *Settings → Help → Show the tour again* repeats it.
+
 ## v0.9.0
 - **Build your own metcon.** On the Metcon tab, *Build your own* makes a chipper for time: add movements with reps, reorder or remove them, then *Use this metcon* or *Copy link* (the same `?metcon=` link as REPGrind makes). The last 5 metcons you used are kept on the phone under *My metcons*.
 
